@@ -5,3 +5,5 @@ const val ROUTE_LOGIN = "login"
 const val ROUTE_DASHBOARD = "dashboard"
 
 const val ROUTE_CAR = "car"
+const val ROUTE_UPDATE_CAR = "update_car/{carId}"
+const val ROUTE_VIEW_CARS = "view_cars"
